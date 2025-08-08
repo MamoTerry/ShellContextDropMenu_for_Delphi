@@ -2,7 +2,9 @@
 ## 右ドラッグドロップで出てくるメニュー for Delphi12.1
 
 「Win.Shell.DropHandler.pas」が本体  
-「Project1」は、動作確認用プロジェクト
+「Project1」は、動作確認用プロジェクト  
+
+DebugView 関連のコメントは無視してください
 
 ## 参考元
 Shell Component Library for Borland Delphi5 （伊藤 隆志氏）  
