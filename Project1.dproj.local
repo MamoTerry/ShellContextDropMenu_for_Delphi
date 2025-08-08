@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2024/06/23 11:39:42.000.056,=E:\DELPHI\11\Unit1.pas</Transaction>
+    <Transaction>2025/08/08 14:23:15.000.160,=E:\DELPHI\12\Unit1.pas</Transaction>
+    <Transaction>2025/08/08 14:23:50.000.647,E:\DELPHI\12\Unit1.dfm=E:\DELPHI\Git-Upload\ShellContextDrop\Unit1.dfm</Transaction>
+    <Transaction>2025/08/08 14:23:50.000.647,E:\DELPHI\12\Unit1.pas=E:\DELPHI\Git-Upload\ShellContextDrop\Unit1.pas</Transaction>
+    <Transaction>2025/08/08 14:24:00.000.367,E:\DELPHI\12\Project1.dproj=E:\DELPHI\Git-Upload\ShellContextDrop\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
